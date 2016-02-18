@@ -1,5 +1,3 @@
-placeholder
-
 # it will be great!
 
 ## Terms/Tools:
@@ -31,3 +29,10 @@ If you already have an account, you'll get a prompt like this:
 ![](assets/img/newmap1.png)
 
 Either way, you'll click **new map** to *create a new map*.
+
+## Exploring the Editor:
+### Your Maps
+
+### Your Datasets
+
+### Connect dataset:
