@@ -29,3 +29,5 @@ If you have others to add, [make a comment on this issue](https://github.com/map
 [University of Wisconsin Data Cheat Sheet](http://geography.wisc.edu/gisdev/index.php/2016/01/12/datacheats/)
 
 [Robin Tolochko's resources list](http://tolomaps.com/resources/#data)
+
+[GeoLode - a catalog of open geodata](http://geolode.org/)
