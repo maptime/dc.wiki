@@ -22,17 +22,18 @@
 ### Create a new map!
 If you've just created your account, you'll get a nice prompt like this:
 
-![](assets/img/newmap2.png)
+![](https://github.com/maptime/dc/blob/gh-pages/newmap2.png)
 
-If you already have an account, you'll get a prompt like this:
-
-![](assets/img/newmap1.png)
-
-Either way, you'll click **new map** to *create a new map*.
+Or if you already had an account you'll be taken to your dashboard. Let's explore the Editor a bit
 
 ## Exploring the Editor:
+
 ### Your Maps
 
+![](https://github.com/maptime/dc/blob/gh-pages/yourmaps.png)
+
 ### Your Datasets
+![](https://github.com/maptime/dc/blob/gh-pages/yourdatasets.png)
 
 ### Connect dataset:
+![](https://github.com/maptime/dc/blob/gh-pages/newdataset.png)
