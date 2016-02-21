@@ -22,7 +22,7 @@
 ### Create a new map!
 If you've just created your account, you'll get a nice prompt like this:
 
-![](https://github.com/maptime/dc/blob/gh-pages/newmap2.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/newmap2.png)
 
 Or if you already had an account you'll be taken to your dashboard. Let's explore the Editor a bit
 
@@ -30,10 +30,10 @@ Or if you already had an account you'll be taken to your dashboard. Let's explor
 
 ### Your Maps
 
-![](https://github.com/maptime/dc/blob/gh-pages/yourmaps.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/yourmaps.png)
 
 ### Your Datasets
-![](https://github.com/maptime/dc/blob/gh-pages/yourdatasets.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/yourdatasets.png)
 
 ### Connect dataset:
-![](https://github.com/maptime/dc/blob/gh-pages/newdataset.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/newdataset.png)
