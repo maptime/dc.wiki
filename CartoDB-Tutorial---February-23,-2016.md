@@ -45,7 +45,7 @@ There are a few ways we can add data to CartoDB. First, lets find some data on [
 3. Click over to the table tab and zoom in if you want to check out the data we're working with. 
 4. Click on API. This dataset's API is a way for us to pull the data out of the server where the dataset lives. 
 5. Click on GeoJSON and copy the link to your computer. 
-![](https://github.com/maptime/dc/blob/gh-pages/img/geojson.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzgeojson.png)
 
 Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 
