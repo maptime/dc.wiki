@@ -111,21 +111,21 @@ If you'd like to add more data to your map, maybe bike lanes or other transporta
 
 You can also create data directly in CartoDB. 
 
-1. In your map, on the upper right there's a plus sign ![](https://github.com/maptime/dc/blob/gh-pages/img/addlayerbutton.png), if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `add an empty layer.` 
+1. In your map, on the upper right there's a plus sign ![](https://github.com/maptime/dc/blob/gh-pages/img/addlayerbutton.png). If the tab is expanded it says `Add New Layer`. Click that to create a new layer. Then pick `Add an empty layer.` 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/addemptylayer.png)
 
 Now let's start drawing our data. 
 
-2. There's a circle with a plus on it at the bottom right. ![](https://github.com/maptime/dc/blob/gh-pages/img/addatabutton.png) That's where you add data to your layer. Click that.
+2. There's a circle with a plus on it at the bottom right. Click it. ![](https://github.com/maptime/dc/blob/gh-pages/img/addatabutton.png) This is where you add data to your layer. 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/pointslinespolygons.png)
 
-Then it will ask you if it's a point, line or polygon. Points are good for a specific place, lines are good for routes (maybe bike trails or something) and polygons are best for areas -- neighborhoods, for example.
+Then it will ask you if you are adding a point, line or polygon. Points are good for specific places (stores, restaurants, bike racks, etc.), lines are good for routes (maybe bike trails or something) and polygons are best for areas -- neighborhoods, for example.
 
-3. Pick which one you prefer. Remember that each layer can only be one type of data -- all points, all lines, or all polygons.
+3. Pick which one you are adding. Remember that each layer can only be one type of data -- all points, all lines, or all polygons.
 
-4. Then you can click to add your data. For points, click once. For lines and polygons, click once for each vertex. When you're done, click the `done` button.
+4. Then you can click to add your data. For points, click once. For lines and polygons, click once for each vertex. When you're done, click the `Done` button.
 
 Now you've created a feature! We can also add attributes to our data. Click on your feature and click the three lines, which is edit data.
 
@@ -137,7 +137,9 @@ It will automatically have fields for `name` and `description`. You can also cli
 
 And that new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
 
-Make sure you change the name of your new layer too! Otherwise it will just be `untitled table` which isn't very helpful. To do that, click "Data View" at the top of the screen, then click the name to change it.
+Make sure you change the name of your new layer too! Otherwise it will just be `untitled table` which isn't very helpful. To do that, click the tab to bring it out, then double click on the name of the layer to change it. 
+
+(Note that this will only rename the layer in this map. If you want to change the data itself, which will help you organize your data better, click on the name of the layer, then where it says `View of untitled table`.
 
 ## Adding Elements
 
