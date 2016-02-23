@@ -173,3 +173,4 @@ Now our map is ready to go! We can publish this out in a few different ways: sha
 * The Map Academy: http://academy.cartodb.com/
 * CartoDB Documentation: http://docs.cartodb.com/
 * MaptimeNYC's favorite SQL Statements for CartoDB: http://blog.cartodb.com/maptime-entry/
+* Free Your Maps from Web Mercator!: http://blog.cartodb.com/free-your-maps-web-mercator/
