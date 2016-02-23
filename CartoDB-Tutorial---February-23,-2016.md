@@ -45,7 +45,7 @@ There are a few ways we can add data to CartoDB. First, lets find some data on [
 3. Click over to the table tab and zoom in if you want to check out the data we're working with. 
 4. Click on API. This dataset's API is a way for us to pull the data out of the server where the dataset lives. 
 5. Click on GeoJSON and copy the link to your computer. 
-![](https://github.com/maptime/dc/blob/gh-pages/img/vzgeojson.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/geojson.png)
 
 Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 
@@ -135,11 +135,11 @@ It will automatically have fields for `name` and `description`. You can also cli
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/addingdata.png)
 
-And that new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
+Make sure you change the name of your new layer too! Otherwise it will just be `untitled_table` which isn't very helpful. To do that, click the tab to bring it out, then double click on the name of the layer to change it. 
 
-Make sure you change the name of your new layer too! Otherwise it will just be `untitled table` which isn't very helpful. To do that, click the tab to bring it out, then double click on the name of the layer to change it. 
+(Note that this will only rename the layer in this map. If you want to change the name of the data itself, which will help you organize your data better, click on the name of the layer, then where it says `View of untitled_table`. ![](https://github.com/maptime/dc/blob/gh-pages/img/renametable.png)) 
 
-(Note that this will only rename the layer in this map. If you want to change the data itself, which will help you organize your data better, click on the name of the layer, then where it says `View of untitled table`.
+Your new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
 
 ## Adding Elements
 
