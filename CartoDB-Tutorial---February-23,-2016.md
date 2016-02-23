@@ -38,6 +38,18 @@ Or if you already had an account you'll be taken to your dashboard. Let's explor
 
 ## Gathering Data
 
+There are a few ways we can add data to CartoDB. First, lets find some data on [opendata.dc.gov](DC's Open Data site) and connect it to CartoDB. 
+
+1. Head to http://opendata.dc.gov/ and search for Vision Zero. Vision Zero is a nation-wide initiative that aims to reduce all traffic-related deaths down to zero. DC has put together a web app where citizens contributed perceived dangers on the street to a map - this is the crowdsourced data from that map. 
+2. Click on the first result. 
+3. Click over to the table tab and zoom in if you want to check out what kind of data we're working with. 
+4. Click on API. This dataset's API is a way for us to pull the data out of the server where the dataset lives. 
+5. Click on GeoJSON and copy the link to your computer. 
+
+Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
+
+
+
 ## Sorting Data 
 
 ## Styling Data
