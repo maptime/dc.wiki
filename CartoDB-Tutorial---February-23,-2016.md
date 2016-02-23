@@ -26,14 +26,19 @@ Or if you already had an account you'll be taken to your dashboard. Let's explor
 
 ## Exploring the Editor:
 
-### Your Maps
+There are two basic views when working in the CartoDB Editor, Your Maps & Your Datasets
 
+### Your Maps
+Here is where you'll find previous maps you've worked on and where you can create new maps
 ![](https://github.com/maptime/dc/blob/gh-pages/img/yourmaps.png)
 
 ### Your Datasets
+Here is where you'll get a list of the datasets you have in your account as well as options to connect to public datasets from the Data Library
 ![](https://github.com/maptime/dc/blob/gh-pages/img/yourdatasets.png)
 
 ### Connect dataset:
+Let's start exploring CartoDB by clicking on New Dataset to gather data for our map!
+
 ![](https://github.com/maptime/dc/blob/gh-pages/img/newdataset.png)
 
 ## Gathering Data
