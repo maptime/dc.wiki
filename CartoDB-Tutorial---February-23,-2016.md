@@ -126,3 +126,9 @@ Now we see some more options available to us! We should see something like this:
 Now our map is ready to go! We can publish this out in a few different ways: sharing links with friends, embedding it onto a web page or blog post, or adding it to another app using CartoDB.js. 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzpublish.png)
+
+## Learn More about CartoDB
+
+* The Map Academy: http://academy.cartodb.com/
+* CartoDB Documentation: http://docs.cartodb.com/
+* MaptimeNYC's favorite SQL Statements for CartoDB: http://blog.cartodb.com/maptime-entry/
