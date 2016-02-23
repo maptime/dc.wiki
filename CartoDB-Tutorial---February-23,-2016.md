@@ -56,6 +56,12 @@ Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 And presto! We should be seeing something like this: 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzdataset.png)
 
+This is the same table that we saw back on DC's Open Data site. At the top of the table, we see the field title, like "comments," and the field type, like "string." Here, you can change the field name, sort the data, add new columns, and more. Different field types will have different kind of visualization options when we get to the map. Since the date field came in as a string, we'll need to change it. 
+
+9. Find the "requestdate" date column and click on "string" underneath it. Change the field type to "date" and confirm the type change. 
+
+Our data is good to go! Now let's move over to the map. 
+
 
 ## Sorting Data 
 
