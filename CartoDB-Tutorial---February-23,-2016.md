@@ -117,7 +117,7 @@ You can also create data directly in CartoDB.
 
 Now let's start drawing our data. 
 
-2. There's a circle with a plus on it at the bottom right. Click it. ![](https://github.com/maptime/dc/blob/gh-pages/img/addatabutton.png) This is where you add data to your layer. 
+2. There's a circle with a plus on it at the bottom right. ![](https://github.com/maptime/dc/blob/gh-pages/img/addatabutton.png) Click it. This is where you add data to your layer. 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/pointslinespolygons.png)
 
@@ -127,17 +127,19 @@ Then it will ask you if you are adding a point, line or polygon. Points are good
 
 4. Then you can click to add your data. For points, click once. For lines and polygons, click once for each vertex. When you're done, click the `Done` button.
 
-Now you've created a feature! We can also add attributes to our data. Click on your feature and click the three lines, which is edit data.
+Now you've created a feature! We can also add attributes to our data. Click on your feature and click the three lines, which is `edit data`.
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/editdatapolygon.png)
 
-It will automatically have fields for `name` and `description`. You can also click `Add new column` to create more fields.
+It will automatically have fields for `name` and `description`. You can also click `Add new column` to create more.
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/addingdata.png)
 
-Make sure you change the name of your new layer too! Otherwise it will just be `untitled_table` which isn't very helpful. To do that, click the tab to bring it out, then double click on the name of the layer to change it. 
+Make sure you change the name of your new layer too! Otherwise it will just be `untitled_table` which isn't very helpful. To do that, click the tab to bring it out, then double click on the name of the layer to change it.
 
-(Note that this will only rename the layer in this map. If you want to change the name of the data itself, which will help you organize your data better, click on the name of the layer, then where it says `View of untitled_table`. ![](https://github.com/maptime/dc/blob/gh-pages/img/renametable.png)) 
+![](https://github.com/maptime/dc/blob/gh-pages/img/renametable.png) 
+
+(Note that this will only rename the layer in this map. If you want to change the name of the data itself, which will help you organize your data better, click on the name of the layer, then where it says `View of untitled_table`. ) 
 
 Your new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
 
