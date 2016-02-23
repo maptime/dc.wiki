@@ -111,13 +111,13 @@ If you'd like to add more data to your map, maybe bike lanes or other transporta
 
 You can also create data directly in CartoDB. 
 
-1. In your map, on the upper right there's a plus sign, if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `new empty layer.` 
+1. In your map, on the upper right there's a plus sign ![](https://github.com/maptime/dc/blob/gh-pages/img/addlayerbutton.png), if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `new empty layer.` 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/addemptylayer.png)
 
 Now let's start drawing our data. 
 
-2. There's a circle with a plus on it at the bottom right. That's where you add data to your layer. Click that.
+2. There's a circle with a plus on it at the bottom right. ![](https://github.com/maptime/dc/blob/gh-pages/img/addatabutton.png) That's where you add data to your layer. Click that.
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/pointslinespolygons.png)
 
@@ -129,7 +129,11 @@ Then it will ask you if it's a point, line or polygon. Points are good for a spe
 
 Now you've created a feature! We can also add attributes to our data. Click on your feature and click the three lines, which is edit data.
 
+![](https://github.com/maptime/dc/blob/gh-pages/img/editdatapolygon.png)
+
 It will automatically have fields for `name` and `description`. You can also click `add new column` to create more fields.
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/addingdata.png)
 
 And that new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
 
