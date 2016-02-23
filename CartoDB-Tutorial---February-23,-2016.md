@@ -125,7 +125,13 @@ Then it will ask you if it's a point, line or polygon. Points are good for a spe
 
 3. Pick which one you prefer. Remember that each layer can only be one type of data -- all points, all lines, or all polygons.
 
-We can also add attributes to our data.
+4. Then you can click to add your data. For points, click once. For lines and polygons, click once for each vertex. When you're done, click the `done` button.
+
+Now you've created a feature! We can also add attributes to our data. Click on your feature and click the three lines, which is edit data.
+
+It will automatically have fields for `name` and `description`. You can also click `add new column` to create more fields.
+
+And that new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
 
 ## Adding Elements
 
