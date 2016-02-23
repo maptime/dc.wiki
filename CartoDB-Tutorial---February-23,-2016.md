@@ -49,23 +49,37 @@ There are a few ways we can add data to CartoDB. First, lets find some data on [
 
 Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 
-6. Head to your datasets and click "New Dataset".
-7. In the lower right text field, paste the Vision Zero GeoJSON link and hit "Submit". 
-8. Click "Add Layer" at the bottom of the screen.
+6. Head to your datasets and click `New Dataset`.
+7. In the lower right text field, paste the Vision Zero GeoJSON link and hit `Submit`. 
+8. Click `Add Layer` at the bottom of the screen.
 
 And presto! We should be seeing something like this: 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzdataset.png)
 
-This is the same table that we saw back on DC's Open Data site. At the top of the table, we see the field title, like "comments," and the field type, like "string." Here, you can change the field name, sort the data, add new columns, and more. Different field types will have different kind of visualization options when we get to the map. Since the date field came in as a string, we'll need to change it. 
+This is the same table that we saw back on DC's Open Data site. At the top of the table, we see the field title, like `comments`, and the field type, like `string`. Here, you can change the field name, sort the data, add new columns, and more. Different field types will have different kind of visualization options when we get to the map. Since the date field came in as a string, we'll need to change it. 
 
-9. Find the "requestdate" date column and click on "string" underneath it. Change the field type to "date" and confirm the type change. 
+9. Find the `requestdate` date column and click on `string` underneath it. Change the field type to `date` and confirm the type change. 
 
 Our data is good to go! Now let's move over to the map. 
 
+10. At the top of the screen, click on "Map View."
 
-## Sorting Data 
+We should see something like this: 
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzmap.png)
+
+On the right hand side of the page we see a bunch of different options to make our map. Click around some and explore. 
 
 ## Styling Data
+
+The first thing we can do is look at how to style our data in different ways. 
+
+1. On the right hand side, click on the paintbrush. This is the wizards panel. Play around with the different styles and suboptions -- what wizard options display what kind of information? Which kinds of wizard options don't make sense for the kind of data we have? This is where the field type comes into play -- some wizard options are only available for some field types. 
+2. We'll visualize this dataset by user type first. Click on the `Category` option and change the column to `usertype`.
+
+## Filtering Data 
+
+
 
 ## Adding Elements
 
