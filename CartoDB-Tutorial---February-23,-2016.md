@@ -80,7 +80,7 @@ The first thing we can do is look at how to style our data in different ways.
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzcategory.png)
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzpeds.png)
-![](https://github.com/maptime/dc/blob/gh-pages/img/vzbikers.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzbikes.png)
 
 ## Filtering Data 
 
