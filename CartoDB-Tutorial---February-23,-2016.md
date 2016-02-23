@@ -56,7 +56,7 @@ Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 
 6. Head to your datasets and click `New Dataset`.
 7. In the lower right text field, paste the Vision Zero GeoJSON link and hit `Submit`. 
-8. Click `Add Layer` at the bottom of the screen. You might have to do this a few times -- for some reason it fails inexplicably. 
+8. Click `Connect Dataset` at the bottom of the screen. You might have to do this a few times -- for some reason it fails inexplicably. 
 
 And presto! We should be seeing something like this: 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzdataset.png)
