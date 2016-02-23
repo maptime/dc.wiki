@@ -49,7 +49,13 @@ There are a few ways we can add data to CartoDB. First, lets find some data on [
 
 Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 
-6. 
+6. Head to your datasets and click "New Dataset".
+7. In the lower right text field, paste the Vision Zero GeoJSON link and hit "Submit". 
+8. Click "Add Layer" at the bottom of the screen.
+
+And presto! We should be seeing something like this: 
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzdataset.png)
+
 
 ## Sorting Data 
 
