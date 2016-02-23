@@ -111,7 +111,7 @@ If you'd like to add more data to your map, maybe bike lanes or other transporta
 
 You can also create data directly in CartoDB. 
 
-1. In your map, on the upper right there's a plus sign ![](https://github.com/maptime/dc/blob/gh-pages/img/addlayerbutton.png), if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `new empty layer.` 
+1. In your map, on the upper right there's a plus sign ![](https://github.com/maptime/dc/blob/gh-pages/img/addlayerbutton.png), if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `add an empty layer.` 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/addemptylayer.png)
 
