@@ -75,19 +75,54 @@ On the right hand side of the page we see a bunch of different options to make o
 The first thing we can do is look at how to style our data in different ways. 
 
 1. On the right hand side, click on the paintbrush. This is the wizards panel. Play around with the different styles and suboptions -- what wizard options display what kind of information? Which kinds of wizard options don't make sense for the kind of data we have? This is where the field type comes into play -- some wizard options are only available for some field types. 
-2. We'll visualize this dataset by user type first. Click on the `Category` option and change the column to `usertype`. You can change the stroke and the colors of the user types if you like. At a glance here we can see where there's a concentration of pedestrian requests or biker requests. 
+2. Move over to the `Torque` category and change the time column to `requestdate` -- this is why we changed this field type earlier! 
+3. Click on the `Category` option and change the column to `usertype`. You can change the stroke and the colors of the user types if you like. At a glance here we can see where there's a concentration of pedestrian requests or biker requests. 
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzcategory.png)
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzpeds.png)
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzbikers.png)
 
-
-
 ## Filtering Data 
 
+If we want to only see biker data, we can make it so. 
 
+1. In the side panel click on the graph icon for `Filters`.
+2. Select `usertype` as the column to filter by, and deselect `pedestrian`, `car driver`, and `null`.
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzfilter.png)
+
+If you want to try some more advanced filtering, you can check out the SQL option and enter some SQL queries. 
+
+## Pop-ups 
+
+Now we can edit what will happen when you click on one of the points of your map. In the side panel, click on the comment icon for `Infowindow`.
+
+1. Decide what fields you want to appear in your popup, and if you want it to be an on-click popup or an on-hover popup. 
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzpopup.png)
+
+To get more advanced, you can switch to HTML and do some custom markup.
+
+## Adding More Data and Making a Map
+
+If you'd like to add more data to your map, maybe bike lanes or other transportation data that would help you tell your story, you can click the blue `+` button at the top of the side panel. This will require you to make a map -- right now we are simply looking at a spatial representation of our dataset. A map is when we add another dataset to create a map layer, where we can do more styling. 
 
 ## Adding Elements
 
+If we haven't added extra data, we need to make this visual representation of the dataset into a map to add a title, legend, and other good map stuff.
+
+1. Add the top right of your map click `Visualize`, and then `Create Map`.
+
+Now we see some more options available to us! We should see something like this: 
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzelements.png)
+
+2. Click on `Add title item` and give your map a title:
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vztitle.png)
+
 ## Publishing Your Map 
 
+Now our map is ready to go! We can publish this out in a few different ways: sharing links with friends, embedding it onto a web page or blog post, or adding it to another app using CartoDB.js. 
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzpublish.png)
