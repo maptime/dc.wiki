@@ -139,9 +139,9 @@ Make sure you change the name of your new layer too! Otherwise it will just be `
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/renametable.png) 
 
-(Note that this will only rename the layer in this map. If you want to change the name of the data itself, which will help you organize your data better, click on the name of the layer, then where it says `View of untitled_table`. ) 
+(Note that this will only rename the layer in this map. If you want to change the name of the data itself, which will help you organize your data better, click where it says `View of untitled_table` and change it there. ) 
 
-Your new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
+Your new data will behave exactly like other data in CartoDB -- you can change symbology, add hover and click behavior, and more.
 
 ## Adding Elements
 
