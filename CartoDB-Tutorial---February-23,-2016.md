@@ -1,5 +1,3 @@
-# it will be great!
-
 ## Terms/Tools:
 
 * [CartoDB](https://cartodb.com/):
@@ -37,3 +35,14 @@ Or if you already had an account you'll be taken to your dashboard. Let's explor
 
 ### Connect dataset:
 ![](https://github.com/maptime/dc/blob/gh-pages/img/newdataset.png)
+
+## Gathering Data
+
+## Sorting Data 
+
+## Styling Data
+
+## Adding Elements
+
+## Publishing Your Map 
+
