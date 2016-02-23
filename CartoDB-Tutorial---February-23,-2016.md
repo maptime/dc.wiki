@@ -113,6 +113,8 @@ You can also create data directly in CartoDB.
 
 1. In your map, on the upper right there's a plus sign, if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `new empty layer.` 
 
+![](https://github.com/maptime/dc/blob/gh-pages/img/addlayer.png)
+
 Now let's start drawing our data. 
 
 2. There's a circle with a plus on it at the bottom right. That's where you add data to your layer. Click that.
