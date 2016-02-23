@@ -113,11 +113,13 @@ You can also create data directly in CartoDB.
 
 1. In your map, on the upper right there's a plus sign, if it's expanded it says `Add New Layer`. Click that to create a new layer. Then pick `new empty layer.` 
 
-![](https://github.com/maptime/dc/blob/gh-pages/img/addlayer.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/addemptylayer.png)
 
 Now let's start drawing our data. 
 
 2. There's a circle with a plus on it at the bottom right. That's where you add data to your layer. Click that.
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/pointslinespolygons.png)
 
 Then it will ask you if it's a point, line or polygon. Points are good for a specific place, lines are good for routes (maybe bike trails or something) and polygons are best for areas -- neighborhoods, for example.
 
