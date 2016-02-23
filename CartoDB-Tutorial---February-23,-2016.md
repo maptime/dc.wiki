@@ -111,7 +111,7 @@ If you'd like to add more data to your map, maybe bike lanes or other transporta
 
 You can also create data directly in CartoDB. 
 
-1. In your map, on the upper right there's a plus sign. Click that to create a new layer. Pick 'new empty layer.' 
+1. In your map, on the upper right there's a plus sign. Click that to create a new layer. Pick `new empty layer.` 
 
 Then it will ask you if it's a point, line or polygon. 
 
