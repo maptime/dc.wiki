@@ -51,7 +51,7 @@ Now we have the dataset ready to connect in CartoDB! Moving to CartoDB...
 
 6. Head to your datasets and click `New Dataset`.
 7. In the lower right text field, paste the Vision Zero GeoJSON link and hit `Submit`. 
-8. Click `Add Layer` at the bottom of the screen.
+8. Click `Add Layer` at the bottom of the screen. You might have to do this a few times -- for some reason it fails inexplicably. 
 
 And presto! We should be seeing something like this: 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/vzdataset.png)
@@ -75,7 +75,13 @@ On the right hand side of the page we see a bunch of different options to make o
 The first thing we can do is look at how to style our data in different ways. 
 
 1. On the right hand side, click on the paintbrush. This is the wizards panel. Play around with the different styles and suboptions -- what wizard options display what kind of information? Which kinds of wizard options don't make sense for the kind of data we have? This is where the field type comes into play -- some wizard options are only available for some field types. 
-2. We'll visualize this dataset by user type first. Click on the `Category` option and change the column to `usertype`.
+2. We'll visualize this dataset by user type first. Click on the `Category` option and change the column to `usertype`. You can change the stroke and the colors of the user types if you like. At a glance here we can see where there's a concentration of pedestrian requests or biker requests. 
+
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzcategory.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzpeds.png)
+![](https://github.com/maptime/dc/blob/gh-pages/img/vzbikers.png)
+
+
 
 ## Filtering Data 
 
