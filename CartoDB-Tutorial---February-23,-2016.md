@@ -131,11 +131,13 @@ Now you've created a feature! We can also add attributes to our data. Click on y
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/editdatapolygon.png)
 
-It will automatically have fields for `name` and `description`. You can also click `add new column` to create more fields.
+It will automatically have fields for `name` and `description`. You can also click `Add new column` to create more fields.
 
 ![](https://github.com/maptime/dc/blob/gh-pages/img/addingdata.png)
 
 And that new data will behave exactly like other data -- you can change symbology, add hover and click behavior, and more.
+
+Make sure you change the name of your new layer too! Otherwise it will just be `untitled table` which isn't very helpful. To do that, click "Data View" at the top of the screen, then click the name to change it.
 
 ## Adding Elements
 
