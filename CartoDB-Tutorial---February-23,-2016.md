@@ -102,7 +102,7 @@ If you want to try some more advanced filtering, you can check out the SQL optio
 
 ## Pop-ups 
 
-Now we can edit what will happen when you click on one of the points of your map. In the side panel, click on the comment icon for `Infowindow`.
+Now we can edit what will happen when you click on or put your mouse over one of the points of your map. In the side panel, click on the comment icon for `Infowindow`.
 
 1. Decide what fields you want to appear in your popup, and if you want it to be an on-click popup or an on-hover popup. 
 
